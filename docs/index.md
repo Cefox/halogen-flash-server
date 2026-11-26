@@ -36,10 +36,12 @@ what that leaves for anything else.
   cache on disk, 1M context, the attention budget, composable context, an
   API key, request records
 - [Precision: what you get, and how to trade it](precision.md)
+- [Qwen3.8-27B](qwen3.8-27b.md): the same image serves it, with images and LoRA adapters
 - [Bring your own GGUF](gguf.md)
 - [Small models on the NPU](npu-small-models.md) and the
   [NPU host details](NPU.md)
 - [Flint preview](flint-preview.md): RecursiveSI's Flint on its own image tag
+- [Inkling-2-Mini preview](inkling-preview.md): Thinking Machines Lab's Inkling-2-Mini on its own image tag, with images and the full context
 
 **Understanding the numbers:**
 

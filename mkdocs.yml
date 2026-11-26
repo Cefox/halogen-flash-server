@@ -70,12 +70,14 @@ nav:
   - Configuration and checkpoints:
       - Configuration: configuration.md
       - Precision: precision.md
+      - Qwen3.8-27B: qwen3.8-27b.md
       - Bring your own GGUF: gguf.md
       - Measuring a checkpoint: checkpoint-tools.md
       - Small models on the NPU: npu-small-models.md
       - NPU host details: NPU.md
       - Agent guard (preview): agent-guard.md
       - Flint preview: flint-preview.md
+      - Inkling-2-Mini preview: inkling-preview.md
   - Numbers:
       - Measured: performance.md
       - Quality: quality.md
